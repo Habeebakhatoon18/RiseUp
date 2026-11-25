@@ -1,6 +1,7 @@
 # Safe Install
 
 **AI-powered npm supply chain security scanner — scan before you install.**
+AX93Z4
 
 Safe Install is a full-stack security platform that analyzes npm packages for vulnerabilities, malicious install scripts, and suspicious source code **before** they land in your `node_modules`. It combines static analysis, CVE lookups, and Google Gemini AI explanations in a developer-friendly CLI and web dashboard.
 
